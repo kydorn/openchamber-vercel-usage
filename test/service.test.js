@@ -369,10 +369,10 @@ describe('extension manifest', () => {
     const parsed = parseManifestJson(manifestText, { hostVersion: '2.10.0' });
     expect(parsed.ok).toBe(true);
     if (!parsed.ok) return;
-    expect(parsed.version).toBe('1.0.0');
+    expect(parsed.version).toBe('1.0.1');
     expect(parsed.manifest.contributes.panel).toMatchObject({
       id: 'vercel-ai-gateway',
-      name: 'Vercel AI Gateway',
+      name: 'Vercel AI Gateway usage tracker',
       icon: 'icon.svg',
     });
     const icon = readFileSync(new URL('../icon.svg', import.meta.url), 'utf8');
