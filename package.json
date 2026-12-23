@@ -1,0 +1,57 @@
+{
+  "name": "openchamber-vercel-usage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenChamber extension showing Vercel AI Gateway usage: Token Pass windows and AI Gateway credit balance",
+  "license": "MIT",
+  "keywords": [
+    "openchamber",
+    "openchamber-extension",
+    "vercel",
+    "ai-gateway",
+    "token-pass",
+    "usage"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kydorn/openchamber-vercel-usage.git"
+  },
+  "homepage": "https://github.com/kydorn/openchamber-vercel-usage#readme",
+  "bugs": {
+    "url": "https://github.com/kydorn/openchamber-vercel-usage/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "check": "openchamber-guest-check ."
+  },
+  "devDependencies": {
+    "@openchamber/sdk": "^2.10.0"
+  },
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": {
+      "openchamber": ">=2.6.0"
+    },
+    "contributes": {
+      "panel": {
+        "id": "vercel-ai-gateway",
+        "name": "Vercel AI Gateway",
+        "icon": "icon.svg"
+      },
+      "service": {
+        "entry": "service/main.js",
+        "runtime": "host",
+        "provides": [
+          "quota"
+        ]
+      },
+      "quota": {
+        "providers": [
+          "vercel",
+          "vercel-token-pass"
+        ]
+      }
+    }
+  }
+}
