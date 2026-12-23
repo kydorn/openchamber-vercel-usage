@@ -1,6 +1,6 @@
-# Vercel AI Gateway usage tracker for OpenChamber
+# Vercel AI Gateway Usage for OpenChamber
 
-Shows your Vercel AI Gateway usage in OpenChamber as a usage provider next to the built-in ones: Token Pass 5-hour and monthly windows as percentages, or your AI Gateway credits balance when there is no Token Pass. OpenChamber draws the card itself on **Settings → Usage**, and can show it in the header, Work Status, the phone and the desktop tray.
+Shows your Vercel AI Gateway usage in OpenChamber as a usage provider next to the built-in ones: Token Pass 5-hour and monthly windows as percentages, or your AI Gateway credits balance when there is no Token Pass. OpenChamber draws the card itself on **Settings → Usage**, where the provider is listed as **Vercel AI Gateway**. It can also show it in the header, Work Status, the phone and the desktop tray.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ Shows your Vercel AI Gateway usage in OpenChamber as a usage provider next to th
 
    For a desktop deep link, use `openchamber://extensions/install?url=https%3A%2F%2Fgithub.com%2Fkydorn%2Fopenchamber-vercel-usage` where links to the app are supported.
 3. Approve the local service. The dialog lists the providers whose credential the extension receives: `vercel` and `vercel-token-pass`.
-4. Open **Settings → Usage** and pick **Vercel AI Gateway usage tracker**. Tick **Show in Work Status** if you want it in the header too.
+4. Open **Settings → Usage** and pick **Vercel AI Gateway**. Tick **Show in Work Status** if you want it in the header too.
 
 There is no panel to open and nothing to build: the extension is a service-only usage provider and ships ready to run. Git installs update through **Settings → Extensions** when `version` changes; add `#v1.0.0` to the URL to pin this release.
 

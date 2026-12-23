@@ -1,8 +1,8 @@
 {
   "name": "openchamber-vercel-usage",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
-  "description": "OpenChamber extension showing Vercel AI Gateway usage: Token Pass windows and AI Gateway credit balance",
+  "description": "Vercel AI Gateway Usage - OpenChamber extension for Token Pass windows and AI Gateway credit balance",
   "license": "MIT",
   "keywords": [
     "openchamber",
@@ -36,7 +36,7 @@
     "contributes": {
       "panel": {
         "id": "vercel-ai-gateway",
-        "name": "Vercel AI Gateway usage tracker",
+        "name": "Vercel AI Gateway",
         "icon": "icon.svg"
       },
       "service": {
